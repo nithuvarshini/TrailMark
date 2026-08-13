@@ -1,0 +1,6 @@
+node_modules/
+uploads/*
+!uploads/.gitkeep
+!uploads/_backup
+!uploads/_exports
+.env

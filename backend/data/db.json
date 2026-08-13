@@ -1,0 +1,544 @@
+{
+  "users": [
+    {
+      "id": "89613ac2-e006-433b-a1c0-892227305573",
+      "name": "Nithuvarshini",
+      "email": "knithuvarshini@gmail.com",
+      "passwordHash": "$2a$10$gSK8Ii7t.CtIX.oaoSV5yOMlDW5NNd5K7d814c1wYP96THPji0eLW",
+      "bio": "",
+      "avatar": "",
+      "createdAt": "2026-08-04T04:24:08.130Z"
+    },
+    {
+      "id": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "name": "Nithuvarshini K",
+      "email": "2403717674422033@cit.edu.in",
+      "passwordHash": "$2a$10$L2.TzGEZrsWsNsmFDfksfurBKhG2xvrKdlsgZgD5O8/VrGoT6i//C",
+      "bio": "AIML Student at CIT",
+      "avatar": "",
+      "createdAt": "2026-08-10T03:55:21.657Z",
+      "shareId": "f94805cc-5959-4068-8bfc-35d20efc4d74",
+      "publicShareEnabled": true
+    }
+  ],
+  "milestones": [
+    {
+      "id": "facbd42e-b00e-429d-9753-52abad5a63fc",
+      "userId": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "title": "Avanzare Hackathon",
+      "category": "Hackathon",
+      "description": "Completed a project for the hackathon and won 3rd place",
+      "organization": "Kongu engineering college",
+      "technologies": [
+        "React",
+        "Node.js",
+        "MongoDB",
+        "OpenAI API",
+        "Git",
+        "Github"
+      ],
+      "skills": [
+        "Full-Stack Development",
+        "API Integration",
+        "Database Management",
+        "Prompt Engineering",
+        "State Management",
+        "Responsive Design"
+      ],
+      "tags": [
+        "AI-powered",
+        "Productivity",
+        "Hackathon",
+        "Web-App",
+        "MERN-Stack",
+        "Innovation"
+      ],
+      "startDate": "2026-07-17",
+      "endDate": "2026-07-18",
+      "status": "completed",
+      "links": {
+        "github": "https://github.com",
+        "demo": "https://vercel.app",
+        "verification": "https://devpost.com"
+      },
+      "files": [
+        {
+          "filename": "98b74971-03ba-4e89-ab6b-35eb4f0c35a8.zip",
+          "originalName": "trailmark.zip",
+          "mimetype": "application/x-zip-compressed",
+          "size": 94788,
+          "contentHash": "3a450c98f14077ed414583d53703b47fd687e421ed589f11baa6f9a315f9898f",
+          "uploadedAt": "2026-08-13T01:05:53.314Z"
+        }
+      ],
+      "createdAt": "2026-08-10T04:21:53.432Z",
+      "updatedAt": "2026-08-13T01:05:53.314Z"
+    },
+    {
+      "id": "25c87e11-ccff-4185-8b1e-c3fcd0e47319",
+      "userId": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "title": "Natural Language Processing",
+      "category": "Certification",
+      "description": "",
+      "organization": "NPTEL",
+      "technologies": [
+        "Python",
+        "NLTK",
+        "SpaCy",
+        "Hugging Face Transformers",
+        "PyTorch",
+        "Scikit-learn",
+        "Google Colab"
+      ],
+      "skills": [
+        "Natural Language Processing",
+        "Deep Learning",
+        "Text Processing",
+        "Sequence Modeling",
+        "Transformers",
+        "Language Generation",
+        "Tokenization",
+        "Vector Embedding"
+      ],
+      "tags": [
+        "NPTEL",
+        "NLP",
+        "AI-Education",
+        "Course-Project",
+        "Text-Analytics",
+        "Python-NLP"
+      ],
+      "startDate": "2026-07-01",
+      "endDate": "2026-08-09",
+      "status": "completed",
+      "links": {
+        "github": "",
+        "demo": "",
+        "verification": ""
+      },
+      "files": [
+        {
+          "filename": "a49119aa-cae3-485a-a700-ccaf5bfd182b.PNG",
+          "originalName": "certifiate.PNG",
+          "mimetype": "image/png",
+          "size": 191154,
+          "contentHash": "80c71da50b07d957de00829b11cb86245e92ec69643b8c2f2700e2b3d180a776",
+          "uploadedAt": "2026-08-13T01:07:24.679Z"
+        }
+      ],
+      "createdAt": "2026-08-10T04:26:20.424Z",
+      "updatedAt": "2026-08-13T01:07:42.049Z"
+    },
+    {
+      "id": "0f2f297b-dae4-458b-8dfd-6f94adadd2e5",
+      "userId": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "title": "Cybersecurity Workshop",
+      "category": "Workshop",
+      "description": "A comprehensive, hands-on training workshop focused on modern web application security principles, defensive programming, and threat mitigation. The program covered practical implementations of secure coding practices, including input sanitization, password hashing, and token-based authentication (JWT). Participants learned how to secure server environments, implement strict access controls, and systematically identify vulnerabilities like SQL Injection and Cross-Site Scripting (XSS) using automated security testing and penetration testing tools like OWASP ZAP",
+      "organization": "CIT ",
+      "technologies": [
+        "React",
+        "PostgreSQL",
+        "JWT",
+        "Helmet.js",
+        "bcrypt",
+        "OWASP ZAP",
+        "Express-Validator"
+      ],
+      "skills": [
+        "Penetration Testing",
+        "Secure Coding",
+        "Vulnerability Assessment",
+        "Authentication & Authorization",
+        "Relational Database Security",
+        "Input Validation",
+        "Web Application Security"
+      ],
+      "tags": [
+        "Cybersecurity",
+        "Infosec",
+        "Web-Security",
+        "Workshop",
+        "Secure-Development",
+        "Threat-Mitigation"
+      ],
+      "startDate": "2026-08-04",
+      "endDate": "2026-08-07",
+      "status": "completed",
+      "links": {
+        "github": "",
+        "demo": "",
+        "verification": ""
+      },
+      "files": [
+        {
+          "filename": "91297f43-4053-4c45-aead-261852d5eabd.PNG",
+          "originalName": "cert2.PNG",
+          "mimetype": "image/png",
+          "size": 143320,
+          "contentHash": "bc69d751800fc56a8a2c6f930b3eab52980fcfb277f19ee0058f2ce65c2b4d9a",
+          "uploadedAt": "2026-08-13T01:08:55.158Z"
+        }
+      ],
+      "createdAt": "2026-08-10T04:31:44.862Z",
+      "updatedAt": "2026-08-13T01:08:55.158Z"
+    },
+    {
+      "id": "f7b7858a-5bf2-487e-a762-c6a9318e2b1e",
+      "userId": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "title": "Virtual Data science Apprentice",
+      "category": "Internship",
+      "description": "A hands-on virtual apprenticeship focused on applying data science methodologies to solve practical business problems. Responsible for performing end-to-end data pipelines including data cleaning, exploratory data analysis (EDA), and statistical modeling. Developed and optimized predictive machine learning models, implemented feature engineering techniques, and created interactive data visualizations to extract actionable insights. Collaborated on data-driven tasks using cloud environments and version control to deliver scalable analytical solutions.",
+      "organization": "YuvaIntern",
+      "technologies": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "Scikit-learn",
+        "Matplotlib",
+        "Seaborn",
+        "Jupyter Notebook"
+      ],
+      "skills": [
+        "Data Analysis",
+        "Predictive Modeling",
+        "Data Cleaning",
+        "Exploratory Data Analysis",
+        "Statistical Analysis",
+        "Feature Engineering",
+        "Machine Learning",
+        "Data Visualization"
+      ],
+      "tags": [
+        "Data-Science",
+        "Machine-Learning",
+        "Virtual-Internship",
+        "Apprenticeship",
+        "Predictive-Analytics",
+        "Python-Programming"
+      ],
+      "startDate": "2026-08-08",
+      "endDate": "",
+      "status": "ongoing",
+      "links": {
+        "github": "",
+        "demo": "",
+        "verification": ""
+      },
+      "files": [],
+      "createdAt": "2026-08-10T04:34:50.734Z",
+      "updatedAt": "2026-08-13T01:04:52.292Z"
+    },
+    {
+      "id": "01f597a4-b82f-4a37-964d-ff46c480ef21",
+      "userId": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "title": "Full Stack Web development",
+      "category": "Course",
+      "description": "",
+      "organization": "Revature",
+      "technologies": [],
+      "skills": [],
+      "tags": [],
+      "startDate": "",
+      "endDate": "",
+      "status": "completed",
+      "links": {
+        "github": "",
+        "demo": "",
+        "verification": ""
+      },
+      "files": [
+        {
+          "filename": "654284c4-1e4b-4377-8fd9-799968e5cb82.PNG",
+          "originalName": "cert3.PNG",
+          "mimetype": "image/png",
+          "size": 262228,
+          "contentHash": "886743894605923dd6a54876c56923247694ffbcceb11f4ff2b1a9caca371f74",
+          "uploadedAt": "2026-08-13T01:10:00.915Z"
+        }
+      ],
+      "createdAt": "2026-08-10T04:48:43.670Z",
+      "updatedAt": "2026-08-13T01:10:00.915Z"
+    },
+    {
+      "id": "56a738a4-6843-4d66-8c5d-948f2b587208",
+      "userId": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "title": "AI Industry Radar",
+      "category": "Project",
+      "description": "",
+      "organization": "",
+      "technologies": [],
+      "skills": [],
+      "tags": [],
+      "startDate": "",
+      "endDate": "",
+      "status": "completed",
+      "links": {
+        "github": "",
+        "demo": "",
+        "verification": ""
+      },
+      "files": [],
+      "createdAt": "2026-08-10T04:50:25.848Z",
+      "updatedAt": "2026-08-10T04:50:25.848Z"
+    },
+    {
+      "id": "bb925189-54ef-4117-9d23-c3de5f4eaf7e",
+      "userId": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "title": "Cybercrime",
+      "category": "Workshop",
+      "description": "",
+      "organization": "CIT",
+      "technologies": [],
+      "skills": [],
+      "tags": [],
+      "startDate": "2026-08-14",
+      "endDate": "2026-08-15",
+      "status": "planned",
+      "links": {
+        "github": "",
+        "demo": "",
+        "verification": ""
+      },
+      "files": [],
+      "createdAt": "2026-08-12T11:02:02.668Z",
+      "updatedAt": "2026-08-12T11:02:02.668Z"
+    },
+    {
+      "id": "a58fb757-a9dd-41ff-8216-ae1218920139",
+      "userId": "4ff9f85c-4ac0-4694-8ade-7acd766f49c8",
+      "title": "cybercrime 2",
+      "category": "Workshop",
+      "description": "",
+      "organization": "CIT",
+      "technologies": [],
+      "skills": [],
+      "tags": [],
+      "startDate": "2026-08-14",
+      "endDate": "2026-08-15",
+      "status": "planned",
+      "links": {
+        "github": "",
+        "demo": "",
+        "verification": ""
+      },
+      "files": [],
+      "createdAt": "2026-08-13T01:11:41.604Z",
+      "updatedAt": "2026-08-13T01:12:56.082Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": "act_1786338276716_swwm1m",
+      "type": "login",
+      "userEmail": "knithuvarshini@gmail.com",
+      "message": "User logged in",
+      "timestamp": "2026-08-10T05:04:36.716Z"
+    },
+    {
+      "id": "act_1786338268487_1zrqib",
+      "type": "logout",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged out",
+      "timestamp": "2026-08-10T05:04:28.487Z"
+    },
+    {
+      "id": "act_1786338138555_d8irrg",
+      "type": "login",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged in",
+      "timestamp": "2026-08-10T05:02:18.555Z"
+    },
+    {
+      "id": "act_1786338132070_baaont",
+      "type": "logout",
+      "userEmail": "knithuvarshini@gmail.com",
+      "message": "User logged out",
+      "timestamp": "2026-08-10T05:02:12.070Z"
+    },
+    {
+      "id": "act_1786338096621_3ij5hi",
+      "type": "login",
+      "userEmail": "knithuvarshini@gmail.com",
+      "message": "User logged in",
+      "timestamp": "2026-08-10T05:01:36.621Z"
+    },
+    {
+      "id": "act_1786338086958_m1w5p6",
+      "type": "logout",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged out",
+      "timestamp": "2026-08-10T05:01:26.958Z"
+    },
+    {
+      "id": "act_1786337425849_4yiwqq",
+      "type": "milestoneCreated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Created milestone \"AI Industry Radar\" (Project)",
+      "timestamp": "2026-08-10T04:50:25.849Z"
+    },
+    {
+      "id": "act_1786337323670_j9j32s",
+      "type": "milestoneCreated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Created milestone \"Full Stack Web development\" (Course)",
+      "timestamp": "2026-08-10T04:48:43.670Z"
+    },
+    {
+      "id": "act_1786337262358_9m6hku",
+      "type": "milestoneDeleted",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Deleted milestone \"fswd \"",
+      "timestamp": "2026-08-10T04:47:42.358Z"
+    },
+    {
+      "id": "act_1786337250099_bpq62x",
+      "type": "milestoneCreated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Created milestone \"fswd \" (Certification)",
+      "timestamp": "2026-08-10T04:47:30.099Z"
+    },
+    {
+      "id": "act_1786337218405_vccit5",
+      "type": "milestoneDeleted",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Deleted milestone \"AI powered Full stack web development\"",
+      "timestamp": "2026-08-10T04:46:58.405Z"
+    },
+    {
+      "id": "act_1786336642447_nbbnnf",
+      "type": "milestoneUpdated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Updated milestone \"Cybersecurity Workshop\"",
+      "timestamp": "2026-08-10T04:37:22.447Z"
+    },
+    {
+      "id": "act_1786336490736_4me1i9",
+      "type": "upload",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Uploaded 1 file(s) for \"Virtual Data science Apprentice\"",
+      "timestamp": "2026-08-10T04:34:50.736Z"
+    },
+    {
+      "id": "act_1786336490735_gh5f9z",
+      "type": "milestoneCreated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Created milestone \"Virtual Data science Apprentice\" (Internship)",
+      "timestamp": "2026-08-10T04:34:50.735Z"
+    },
+    {
+      "id": "act_1786336304872_5fw4yd",
+      "type": "upload",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Uploaded 1 file(s) for \"Cybersecurity \"",
+      "timestamp": "2026-08-10T04:31:44.872Z"
+    },
+    {
+      "id": "act_1786336304871_2bwg2s",
+      "type": "milestoneCreated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Created milestone \"Cybersecurity \" (Workshop)",
+      "timestamp": "2026-08-10T04:31:44.871Z"
+    },
+    {
+      "id": "act_1786335980425_5eihl7",
+      "type": "milestoneCreated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Created milestone \"Natural Language Processing\" (Certification)",
+      "timestamp": "2026-08-10T04:26:20.425Z"
+    },
+    {
+      "id": "act_1786335794619_3ewbi4",
+      "type": "milestoneCreated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Created milestone \"AI powered Full stack web development\" (Course)",
+      "timestamp": "2026-08-10T04:23:14.619Z"
+    },
+    {
+      "id": "act_1786335713434_flkmbr",
+      "type": "upload",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Uploaded 1 file(s) for \"Avanzare Hackathon\"",
+      "timestamp": "2026-08-10T04:21:53.434Z"
+    },
+    {
+      "id": "act_1786335713433_87mu2x",
+      "type": "milestoneCreated",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Created milestone \"Avanzare Hackathon\" (Hackathon)",
+      "timestamp": "2026-08-10T04:21:53.433Z"
+    },
+    {
+      "id": "act_1786334975869_3dq4n4",
+      "type": "login",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged in",
+      "timestamp": "2026-08-10T04:09:35.869Z"
+    },
+    {
+      "id": "act_1786334319391_loi8go",
+      "type": "login",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged in",
+      "timestamp": "2026-08-10T03:58:39.391Z"
+    },
+    {
+      "id": "act_1786334299793_1yi7xn",
+      "type": "logout",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged out",
+      "timestamp": "2026-08-10T03:58:19.793Z"
+    },
+    {
+      "id": "act_1786334263335_gukgag",
+      "type": "login",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged in",
+      "timestamp": "2026-08-10T03:57:43.335Z"
+    },
+    {
+      "id": "act_1786334222608_53pjs0",
+      "type": "logout",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged out",
+      "timestamp": "2026-08-10T03:57:02.608Z"
+    },
+    {
+      "id": "act_1786334208943_29l367",
+      "type": "login",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged in",
+      "timestamp": "2026-08-10T03:56:48.943Z"
+    },
+    {
+      "id": "act_1786334147248_1rql84",
+      "type": "logout",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "User logged out",
+      "timestamp": "2026-08-10T03:55:47.248Z"
+    },
+    {
+      "id": "act_1786334121665_j5avb5",
+      "type": "login",
+      "userEmail": "2403717674422033@cit.edu.in",
+      "message": "Account created and logged in",
+      "timestamp": "2026-08-10T03:55:21.665Z"
+    },
+    {
+      "id": "act_1786334057121_sua186",
+      "type": "logout",
+      "userEmail": "knithuvarshini@gmail.com",
+      "message": "User logged out",
+      "timestamp": "2026-08-10T03:54:17.121Z"
+    },
+    {
+      "id": "act_1785817448148_zruhs6",
+      "type": "login",
+      "userEmail": "knithuvarshini@gmail.com",
+      "message": "Account created and logged in",
+      "timestamp": "2026-08-04T04:24:08.148Z"
+    }
+  ],
+  "nextActions": []
+}
